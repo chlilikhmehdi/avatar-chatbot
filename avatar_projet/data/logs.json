@@ -1,0 +1,140 @@
+[
+  {
+    "timestamp": "2026-05-14 14:17:06",
+    "lang": "fr",
+    "user": "bonjour",
+    "avatar": "Bonjour ! Je suis votre assistant pédagogique. Comment puis-je vous aider ?"
+  },
+  {
+    "timestamp": "2026-05-14 14:17:15",
+    "lang": "fr",
+    "user": "c'est qoui variable",
+    "avatar": "Une variable est un espace mémoire nommé qui stocke une valeur modifiable."
+  },
+  {
+    "timestamp": "2026-05-14 14:17:48",
+    "lang": "en",
+    "user": "the speaker the speaker",
+    "avatar": "I didn't understand. Could you rephrase or ask another question?"
+  },
+  {
+    "timestamp": "2026-05-14 14:17:50",
+    "lang": "fr",
+    "user": "bonjour",
+    "avatar": "Bonjour ! Je suis votre assistant pédagogique. Comment puis-je vous aider ?"
+  },
+  {
+    "timestamp": "2026-05-14 14:17:50",
+    "lang": "fr",
+    "user": "bonjour",
+    "avatar": "Bonjour ! Je suis votre assistant pédagogique. Comment puis-je vous aider ?"
+  },
+  {
+    "timestamp": "2026-05-14 14:17:50",
+    "lang": "fr",
+    "user": "bonjour",
+    "avatar": "Bonjour ! Je suis votre assistant pédagogique. Comment puis-je vous aider ?"
+  },
+  {
+    "timestamp": "2026-05-14 14:18:05",
+    "lang": "fr",
+    "user": "c'est quoi printemps",
+    "avatar": "Je n'ai pas compris. Pouvez-vous reformuler ou poser une autre question ?"
+  },
+  {
+    "timestamp": "2026-05-14 14:18:07",
+    "lang": "fr",
+    "user": "c'est quoi put",
+    "avatar": "Je n'ai pas compris. Pouvez-vous reformuler ou poser une autre question ?"
+  },
+  {
+    "timestamp": "2026-05-14 14:18:07",
+    "lang": "fr",
+    "user": "c'est quoi put",
+    "avatar": "Je n'ai pas compris. Pouvez-vous reformuler ou poser une autre question ?"
+  },
+  {
+    "timestamp": "2026-05-14 14:18:14",
+    "lang": "fr",
+    "user": "mets-moi putin",
+    "avatar": "Je n'ai pas compris. Pouvez-vous reformuler ou poser une autre question ?"
+  },
+  {
+    "timestamp": "2026-05-14 14:18:24",
+    "lang": "fr",
+    "user": "c'est quoi une variable",
+    "avatar": "Une variable est un espace mémoire nommé qui stocke une valeur modifiable."
+  },
+  {
+    "timestamp": "2026-05-14 14:26:02",
+    "lang": "fr",
+    "user": "c'est qoui informatique ",
+    "avatar": "R est un langage dédié à l'analyse statistique et la visualisation de données. Très utilisé en data science et bioinformatique."
+  },
+  {
+    "timestamp": "2026-06-08 11:37:44",
+    "lang": "fr",
+    "user": "hi",
+    "avatar": "Bonjour ! Je suis votre assistant pédagogique en informatique. Comment puis-je vous aider ?"
+  },
+  {
+    "timestamp": "2026-06-08 11:37:44",
+    "lang": "fr",
+    "user": "hi",
+    "avatar": "Bonjour ! Je suis votre assistant pédagogique en informatique. Comment puis-je vous aider ?"
+  },
+  {
+    "timestamp": "2026-06-08 12:19:28",
+    "lang": "fr",
+    "user": "c'est qoui informatique",
+    "avatar": "Kubernetes orchestre des conteneurs Docker à grande échelle : déploiement, mise à l'échelle, gestion."
+  },
+  {
+    "timestamp": "2026-06-08 12:19:39",
+    "lang": "fr",
+    "user": "java",
+    "avatar": "Java est un langage compilé (bytecode JVM), typé statiquement, orienté objet. Principe WORA (Write Once Run Anywhere)."
+  },
+  {
+    "timestamp": "2026-06-08 12:19:56",
+    "lang": "fr",
+    "user": "c'est quoi Java",
+    "avatar": "Java est un langage compilé (bytecode JVM), typé statiquement, orienté objet. Principe WORA (Write Once Run Anywhere)."
+  },
+  {
+    "timestamp": "2026-06-08 20:06:45",
+    "lang": "fr",
+    "user": "c'est quoi c'est quoi Java",
+    "avatar": "Java est un langage compilé (bytecode JVM), typé statiquement, orienté objet. Principe WORA (Write Once Run Anywhere)."
+  },
+  {
+    "timestamp": "2026-06-08 20:07:02",
+    "lang": "fr",
+    "user": "qoui javascript",
+    "avatar": "JavaScript est le langage du web côté client. Interprété, typé dynamiquement, supportant la POO et la programmation fonctionnelle."
+  },
+  {
+    "timestamp": "2026-06-08 20:07:13",
+    "lang": "fr",
+    "user": "C'EST QOUI POO? ",
+    "avatar": "Un pare-feu (firewall) filtre le trafic réseau entrant et sortant selon des règles de sécurité définies."
+  },
+  {
+    "timestamp": "2026-06-09 09:28:58",
+    "lang": "fr",
+    "user": "expliquer moi Python",
+    "avatar": "Python est un langage interprété, typé dynamiquement, multi-paradigme (POO, fonctionnel, impératif). Très utilisé en IA, data science et web."
+  },
+  {
+    "timestamp": "2026-06-09 09:55:35",
+    "lang": "fr",
+    "user": "c'est qoui POO",
+    "avatar": "Un pare-feu (firewall) filtre le trafic réseau entrant et sortant selon des règles de sécurité définies."
+  },
+  {
+    "timestamp": "2026-06-09 09:55:46",
+    "lang": "fr",
+    "user": "c'est qoui JavaScript",
+    "avatar": "JavaScript est le langage du web côté client. Interprété, typé dynamiquement, supportant la POO et la programmation fonctionnelle."
+  }
+]

@@ -1,0 +1,9 @@
+SpeechRecognition
+pyaudio
+pyttsx3
+langdetect
+spacy
+transformers
+torch
+sentence-transformers
+vosk
